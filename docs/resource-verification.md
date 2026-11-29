@@ -62,7 +62,7 @@ Audit date: 2026-11-29. Source reviewed means publisher page retrieved through w
 | Rectangle | [operating-systems](../categories/operating-systems.md) | [Publisher candidate](https://rectangleapp.com) | Pending | Confirm identity, availability and description. |
 | CleanShot X | [operating-systems](../categories/operating-systems.md) | [Publisher candidate](https://cleanshot.com) | Pending | Confirm identity, availability and description. |
 | PowerToys | [operating-systems](../categories/operating-systems.md) | [Publisher candidate](https://github.com/microsoft/PowerToys) | Pending | Confirm identity, availability and description. |
-| Alfred alternatives index | [operating-systems](../categories/operating-systems.md) | [Publisher candidate](https://github.com/jaywcjlove/awesome-mac) | Source reviewed | Maintainer describes general macOS software collection; rename to Awesome Mac. |
+| Awesome Mac | [operating-systems](../categories/operating-systems.md) | [Publisher candidate](https://github.com/jaywcjlove/awesome-mac) | Source reviewed | Maintainer describes general macOS software collection; renamed to Awesome Mac; original URL preserved. |
 | Firefox | [web-browsers](../categories/web-browsers.md) | [Publisher candidate](https://www.mozilla.org/firefox/) | Pending | Confirm identity, availability and description. |
 | Chrome | [web-browsers](../categories/web-browsers.md) | [Publisher candidate](https://www.google.com/chrome/) | Pending | Confirm identity, availability and description. |
 | MDN | [web-browsers](../categories/web-browsers.md) | [Publisher candidate](https://developer.mozilla.org) | Pending | Confirm identity, availability and description. |
