@@ -2,7 +2,7 @@
 
 A curated collection of digital tools and resources for thinking, creating, building, learning, and organizing work.
 
-**Development status:** Draft collection; 88 entries awaiting individual link and editorial verification. Existing entries are preserved, not newly certified.
+**Development status:** Draft collection; 88 entries; five publisher sources reviewed, 83 pending source review. Full link and editorial approval remains outstanding. Existing entries are preserved, not newly certified.
 
 ## Contents
 
@@ -46,9 +46,13 @@ These icons provide additional information about a resource when shown beside an
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), [curation standards](docs/curation-standard.md), and [roadmap](ROADMAP.md).
 
+## Verification
+
+See the [resource verification register](docs/resource-verification.md).
+
 ## License
 
-Pending maintainer decision; no new license is asserted.
+Pending maintainer decision; no new license is asserted. See the [licensing comparison](docs/licensing-comparison.md).
 
 [oss-icon]: https://img.shields.io/badge/open%20source-3DA639?style=flat-square&logo=opensourceinitiative&logoColor=white
 [free-icon]: https://img.shields.io/badge/free-0078D4?style=flat-square
