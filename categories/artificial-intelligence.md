@@ -9,10 +9,10 @@
 - [Perplexity](https://www.perplexity.ai/) - AI-powered search and answer tool for researching questions.
 - [Agent Skills](https://agentskills.io/) - Open format and documentation for reusable agent skills.
 - [Anthropic Skills](https://github.com/anthropics/skills) - Public repository of example agent skills.
-- [OpenAI Plugins](https://github.com/openai/plugins) - Repository of plugins for extending AI workflows.
-- [Claude Plugins](https://github.com/anthropics/knowledge-work-plugins) - Collection of plugins for knowledge-work tasks.
-- [OpenPets](https://openpets.dev/) - Open-source desktop pets with optional AI companion features.
-- [Miru](https://github.com/kiyotakali/Miru) - Open-source AI companion project with a desktop pet.
+- [OpenAI Plugins](https://github.com/openai/plugins) - Publisher-maintained repository of OpenAI plugins; check individual plugin compatibility.
+- [Claude Plugins](https://github.com/anthropics/knowledge-work-plugins) - Publisher-maintained plugins primarily for knowledge work in Claude Cowork.
+- [OpenPets](https://openpets.dev/) - Desktop pets with optional AI assistance and coding-tool integrations.
+- [Miru](https://github.com/kiyotakali/Miru) - Desktop AI companion project with memory and synchronization; privacy and maintenance review pending.
 
 ## Proposed additions — pending verification
 
